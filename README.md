@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 03/12/26
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +20,8 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+<img width="1912" height="1150" alt="640688829-dbc5941a-e7af-4652-8e45-c41dd1d354e7" src="https://github.com/user-attachments/assets/38449f2e-28b7-4622-a369-e49eb5059b1c" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -93,9 +94,12 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-•	show ip interface brief on CustomerRouter<br>
-•	show ip route<br>
-•	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="1912" height="1150" alt="640689159-c6ac64d9-ffeb-4215-bc3b-5740fef62b31" src="https://github.com/user-attachments/assets/67e66bae-7f15-4ea6-8770-be7bf94d4650" />
+<img width="1912" height="1150" alt="640689505-bcf795b2-ffc9-4663-875b-1129b896246a" src="https://github.com/user-attachments/assets/3731203f-5a96-43a9-9fd0-28a7834d3659" />
+<img width="1912" height="1150" alt="640690498-4c783dc4-6ee4-4961-8170-fac23f21a1e6" src="https://github.com/user-attachments/assets/2dedad21-4ec0-473b-b24d-027a41f4ccdf" />
+<img width="1912" height="1150" alt="640688487-ff6f90e6-9e1a-4f3c-8891-031097309e11" src="https://github.com/user-attachments/assets/d9b17498-dfe6-4975-8d62-bf3ea6fbbbdc" />
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
